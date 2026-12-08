@@ -70,5 +70,6 @@ RUN cargo binstall cargo-chef@0.1 --no-confirm --locked
 RUN cargo binstall trunk@0.22.0 --no-confirm --locked
 RUN cargo binstall wasm-bindgen-cli@0.2.129 --no-confirm --locked
 RUN cargo binstall tauri-cli@2 --no-confirm --locked
+RUN cargo binstall dioxus-cli@0.8.0-alpha.4 --no-confirm --locked
 
 WORKDIR /app
